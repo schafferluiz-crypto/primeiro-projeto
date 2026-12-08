@@ -1,0 +1,9 @@
+TECHBLOG - COMO EXECUTAR
+
+1. Extraia os arquivos do ZIP para uma pasta.
+2. Abra o arquivo index.html no navegador (Chrome, Edge ou Firefox).
+3. Use o formulário 'Publicar' para criar um artigo.
+4. Use os botões de reação para curtir ou não curtir.
+
+Os artigos e as reações ficam salvos no armazenamento local do navegador.
+Para publicar o site na internet, será necessário hospedá-lo em um serviço de hospedagem.

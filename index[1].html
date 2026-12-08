@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Blog de tecnologia: novidades, programação e inovação.">
+  <title>TechBlog | Tecnologia para todos</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="TechBlog início"><span class="brand-mark">T</span> Tech<span>Blog</span></a>
+    <nav aria-label="Navegação principal">
+      <a href="#inicio">Início</a>
+      <a href="#artigos">Artigos</a>
+      <a href="#novo-post">Publicar</a>
+    </nav>
+    <a class="top-cta" href="#novo-post">Escrever post <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="inicio">
+      <div class="hero-copy">
+        <p class="eyebrow"><span class="pulse"></span> IDEIAS, CÓDIGO E INOVAÇÃO</p>
+        <h1>O futuro da tecnologia começa <em>com uma ideia.</em></h1>
+        <p class="hero-text">Um espaço para descobrir novidades, compartilhar conhecimento e conversar sobre o mundo digital.</p>
+        <a class="primary-button" href="#artigos">Explorar publicações <span>↓</span></a>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="code-window">
+          <div class="window-dots"><i></i><i></i><i></i><span>hello-world.js</span></div>
+          <div class="code-lines">
+            <p><b>01</b> <span class="purple">const</span> futuro = {</p>
+            <p><b>02</b> &nbsp; tecnologia: <span class="green">'infinita'</span>,</p>
+            <p><b>03</b> &nbsp; criatividade: <span class="orange">true</span>,</p>
+            <p><b>04</b> &nbsp; ideias: <span class="blue">∞</span></p>
+            <p><b>05</b> };</p>
+            <p><b>06</b> <span class="purple">console</span>.log(futuro);<span class="cursor"></span></p>
+          </div>
+        </div>
+        <div class="floating-chip chip-top">⌘ &nbsp; CREATE</div>
+        <div class="floating-chip chip-bottom">✦ &nbsp; EXPLORE</div>
+      </div>
+    </section>
+
+    <section class="content-section" id="artigos">
+      <div class="section-heading">
+        <div><p class="eyebrow">FIQUE POR DENTRO</p><h2>Últimas publicações<span>.</span></h2></div>
+        <span class="post-count" id="post-count">03 ARTIGOS</span>
+      </div>
+      <div class="filter-row">
+        <span>Conhecimento em movimento</span>
+        <label class="search-box"><span>⌕</span><input id="search" type="search" placeholder="Buscar artigos..." aria-label="Buscar artigos"></label>
+      </div>
+      <div class="post-grid" id="post-list" aria-live="polite"></div>
+      <p class="empty-state" id="empty-state" hidden>Nenhum artigo encontrado. Que tal buscar outro termo?</p>
+    </section>
+
+    <section class="publish-section" id="novo-post">
+      <div class="publish-intro">
+        <p class="eyebrow">SUA VEZ DE COMPARTILHAR</p>
+        <h2>Tem uma ideia?<br><em>Publique aqui.</em></h2>
+        <p>Compartilhe o que você está aprendendo. Toda grande descoberta começa quando alguém decide dividir conhecimento.</p>
+        <div class="publish-note"><span>✦</span> Seus posts ficam salvos neste navegador.</div>
+      </div>
+      <form class="post-form" id="post-form">
+        <label for="post-title">Título do artigo</label>
+        <input id="post-title" name="title" maxlength="80" placeholder="Ex.: O que é inteligência artificial?" required>
+        <label for="post-category">Categoria</label>
+        <select id="post-category" name="category">
+          <option>Programação</option><option>Inteligência Artificial</option><option>Inovação</option><option>Segurança digital</option><option>Carreira</option>
+        </select>
+        <label for="post-excerpt">Conteúdo</label>
+        <textarea id="post-excerpt" name="excerpt" rows="5" maxlength="500" placeholder="Escreva sua ideia em até 500 caracteres..." required></textarea>
+        <div class="form-footer"><small>Máximo de 500 caracteres</small><button class="primary-button" type="submit">Publicar artigo <span>↗</span></button></div>
+        <p class="form-message" id="form-message" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer><a class="brand" href="#"><span class="brand-mark">T</span> Tech<span>Blog</span></a><p>Feito para quem tem curiosidade sobre o amanhã.</p><span>© <span id="year"></span> TechBlog</span></footer>
+</body>
+</html>
